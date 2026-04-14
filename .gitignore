@@ -4,3 +4,6 @@
 /UserSettings/
 
 .DS_Store
+.idea/
+
+/obj/
